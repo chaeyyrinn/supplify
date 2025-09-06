@@ -65,6 +65,7 @@
             once: true, // animasi muncul sekali
         });
     </script>
+    
 
 </body>
 

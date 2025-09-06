@@ -1,39 +1,38 @@
 <x-app-layout>
-    <!-- Hero Section -->
-    <section class="px-6 md:px-10 py-10">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center w-full">
+   <!-- Hero Section -->
+<section class="px-6 md:px-10 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center w-full">
 
-            <!-- Kotak Navy -->
-            <div class="bg-[#1F2544] text-white w-full h-full p-8 md:p-12 rounded-lg shadow-lg"
-                data-aos="fade-right">
-                <h1 class="font-bold text-3xl md:text-5xl leading-tight">
-                    Simplify Your <br> Supply, Amplify <br> Your Growth.
-                </h1>
-                <p class="mb-8 mt-2 text-base md:text-lg lg:text-xl font-medium leading-relaxed text-gray-200 max-w-xl" data-aos="fade-up" data-aos-delay="200">
-                    Suplify mempertemukan penjual dan pembeli dalam satu platform
-                    untuk memudahkan jual beli bahan baku dan produk berkualitas
-                    secara cepat, transparan, dan tepat waktu.
-                </p>
-                <div class="flex space-x-4" data-aos="fade-up" data-aos-delay="300">
-                    <a href="{{ route('penjual.produk.create') }}"
-                        class="bg-[#FAE3AC] text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-200 transition">
-                        Tambah Produk
-                    </a>
-                    <a href="#about"
-                        class="border border-[#FAE3AC] px-6 py-3 rounded-lg font-semibold hover:bg-[#FAE3AC] hover:text-gray-900 transition">
-                        Tentang Kami
-                    </a>
-                </div>
-            </div>
-
-            <!-- Gambar -->
-            <div class="flex justify-center" data-aos="fade-left" data-aos-delay="200">
-                <img src="{{ asset('image/hero-seller.jpg') }}"
-                    alt="Product Image"
-                    class="rounded-lg shadow-lg w-full h-[500px] object-cover">
+        <!-- Kotak Navy -->
+        <div class="bg-[#1F2544] text-white w-full h-full p-8 md:p-12 rounded-lg shadow-lg" data-aos="fade-right">
+            <h1 class="font-bold text-3xl md:text-5xl leading-tight">
+                Simplify Your <br> Supply, Amplify <br> Your Growth.
+            </h1>
+            <p class="mb-8 mt-2 text-base md:text-lg lg:text-xl font-medium leading-relaxed text-gray-200 max-w-xl"
+                data-aos="fade-up" data-aos-delay="200">
+                Suplify mempertemukan penjual dan pembeli dalam satu platform
+                untuk memudahkan jual beli bahan baku dan produk berkualitas
+                secara cepat, transparan, dan tepat waktu.
+            </p>
+            <div class="flex flex-wrap gap-4" data-aos="fade-up" data-aos-delay="300">
+                <a href="{{ route('penjual.produk.create') }}"
+                    class="bg-[#FAE3AC] text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-200 transition">
+                    Tambah Produk
+                </a>
+                <a href="#about"
+                    class="border border-[#FAE3AC] px-6 py-3 rounded-lg font-semibold hover:bg-[#FAE3AC] hover:text-gray-900 transition">
+                    Tentang Kami
+                </a>
             </div>
         </div>
-    </section>
+
+        <!-- Gambar (hanya muncul di md ke atas) -->
+        <div class="hidden md:flex justify-center" data-aos="fade-left" data-aos-delay="200">
+            <img src="{{ asset('image/hero-seller.jpg') }}" alt="Product Image"
+                class="rounded-lg shadow-lg w-full max-h-[500px] object-cover">
+        </div>
+    </div>
+</section>
 
 
     <!-- Tentang Kami -->

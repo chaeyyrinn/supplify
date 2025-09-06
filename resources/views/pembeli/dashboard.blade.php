@@ -90,44 +90,46 @@
 
 
     {{-- Contoh Kreasi Produk --}}
-    <section class="bg-[#1F2544] rounded-[10px] p-6 md:p-8 mb-8 mx-8" data-aos="fade-up" data-aos-duration="1000">
-        <h2 class="text-white font-bold text-2xl md:text-3xl mb-10 text-center" data-aos="fade-down" data-aos-duration="900">
-            Contoh Kreasi Produk
-        </h2>
-        <div class="grid md:grid-cols-2 gap-6">
+<section class="bg-[#1F2544] dark:bg-gray-800 rounded-xl p-6 md:p-8 mb-8 mx-4 md:mx-8 transition-colors duration-300" data-aos="fade-up" data-aos-duration="1000">
+    <h2 class="text-white font-bold text-2xl md:text-3xl mb-8 text-center" data-aos="fade-down" data-aos-duration="900">
+        Contoh Kreasi Produk
+    </h2>
 
-            {{-- Kulit sintetis jadi Sabuk --}}
-            <div class="bg-[#FAE3AC] rounded-lg p-6 flex flex-col items-center text-center" data-aos="fade-in" data-aos-duration="1000">
-                <h3 class="text-xl font-semibold text-gray-800 mb-4">Kulit sintetis</h3>
-                <div class="flex items-center gap-4">
-                    <img src="{{ asset('image/leather.jpg') }}" class="w-32 h-32 object-cover rounded-md">
-                    <span class="text-2xl font-bold">→</span>
-                    <img src="{{ asset('image/belts.jpg') }}" class="w-32 h-32 object-cover rounded-md">
-                </div>
-                <p class="mt-4 text-gray-700 leading-relaxed">
-                    Dari potongan <span class="font-semibold">kulit sintetis</span>, kita bisa membuat <span class="font-semibold">sabuk handmade</span>.
-                    Prosesnya tidak sulit, cukup dengan sedikit keterampilan menjahit dan alat sederhana.
-                    Hasil akhirnya kokoh, elegan, dan ramah lingkungan karena memanfaatkan bahan sisa yang biasanya terbuang.
-                </p>
+    <div class="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+
+        {{-- Kulit sintetis jadi Sabuk --}}
+        <div class="bg-[#FAE3AC] dark:bg-yellow-50 rounded-lg p-5 md:p-6 flex flex-col items-center text-center transition-colors duration-300" data-aos="fade-right" data-aos-duration="1000">
+            <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-800 mb-4">Kulit sintetis</h3>
+            <div class="flex items-center gap-3 md:gap-4 mb-4">
+                <img src="{{ asset('image/leather.jpg') }}" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-md shadow-sm">
+                <span class="text-xl md:text-2xl font-bold text-gray-700 dark:text-gray-800">→</span>
+                <img src="{{ asset('image/belts.jpg') }}" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-md shadow-sm">
             </div>
-
-            {{-- Benang jadi Boneka Rajut --}}
-            <div class="bg-[#FAE3AC] rounded-lg p-6 flex flex-col items-center text-center" data-aos="fade-in" data-aos-duration="1000">
-                <h3 class="text-xl font-semibold text-gray-800 mb-4">Benang wol</h3>
-                <div class="flex items-center gap-4">
-                    <img src="{{ asset('image/benang.png') }}" class="w-32 h-32 object-cover rounded-md">
-                    <span class="text-2xl font-bold">→</span>
-                    <img src="{{ asset('image/bebek.png') }}" class="w-32 h-32 object-cover rounded-md">
-                </div>
-                <p class="mt-4 text-gray-700 leading-relaxed">
-                    Dari sisa <span class="font-semibold">benang wol</span>, kita bisa mengolahnya menjadi <span class="font-semibold">boneka rajut (amigurumi)</span>.
-                    Membuatnya membutuhkan kesabaran, tapi tidak sulit untuk dipelajari dengan pola sederhana.
-                    Produk ini sangat diminati karena unik, lucu, dan bisa jadi hadiah spesial buatan tangan.
-                </p>
-            </div>
-
+            <p class="text-gray-700 dark:text-gray-800 leading-relaxed text-sm md:text-base">
+                Dari potongan <span class="font-semibold">kulit sintetis</span>, kita bisa membuat <span class="font-semibold">sabuk handmade</span>.
+                Prosesnya tidak sulit, cukup dengan sedikit keterampilan menjahit dan alat sederhana.
+                Hasil akhirnya kokoh, elegan, dan ramah lingkungan karena memanfaatkan bahan sisa yang biasanya terbuang.
+            </p>
         </div>
-    </section>
+
+        {{-- Benang jadi Boneka Rajut --}}
+        <div class="bg-[#FAE3AC] dark:bg-yellow-50 rounded-lg p-5 md:p-6 flex flex-col items-center text-center transition-colors duration-300" data-aos="fade-left" data-aos-duration="1000">
+            <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-800 mb-4">Benang wol</h3>
+            <div class="flex items-center gap-3 md:gap-4 mb-4">
+                <img src="{{ asset('image/benang.png') }}" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-md shadow-sm">
+                <span class="text-xl md:text-2xl font-bold text-gray-700 dark:text-gray-800">→</span>
+                <img src="{{ asset('image/bebek.png') }}" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-md shadow-sm">
+            </div>
+            <p class="text-gray-700 dark:text-gray-800 leading-relaxed text-sm md:text-base">
+                Dari sisa <span class="font-semibold">benang wol</span>, kita bisa mengolahnya menjadi <span class="font-semibold">boneka rajut (amigurumi)</span>.
+                Membuatnya membutuhkan kesabaran, tapi tidak sulit untuk dipelajari dengan pola sederhana.
+                Produk ini sangat diminati karena unik, lucu, dan bisa jadi hadiah spesial buatan tangan.
+            </p>
+        </div>
+
+    </div>
+</section>
+
 
     <!-- Statistik -->
     <section class="bg-[#1F2544] text-white py-12 px-6 mx-8 mb-8 rounded-lg" data-aos="fade-up">
